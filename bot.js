@@ -329,4 +329,4 @@ client.on("message", async msg => {
   
 });
 
-client.login("NzI5MzA3NjYyMjg5ODYyNzA2.XwHCsA.g0Y5lwAdgT7Q2z8N0lLS1nS3rt4");
+client.login("NzI5MzA3NjYyMjg5ODYyNzA2.XwHCsA.dXPxSDxgGhnfHqzlNrKVlET2tzE");

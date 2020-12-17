@@ -11,7 +11,7 @@ module.exports.conf = {
   enabled: true,
   guildOnly: false,
   aliases: ["gtten"],
-  permLevel: 4
+  permLevel: 2
 };
 
 module.exports.help = {
